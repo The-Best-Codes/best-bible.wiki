@@ -1,11 +1,11 @@
-# getVerse Function
+# getChapter Function
 
-The `getVerse` function is another core component of the Best Bible package, allowing you to retrieve specific chapters from the Bible with various output options.
+The `getChapter` function is another core component of the Best Bible package, allowing you to retrieve specific chapters from the Bible with various output options.
 
 ## Function Signature
 
 ```javascript
-function getVerse(bookName, chapterNumber, outputType = "default", cleanVerse = true)
+function getChapter(bookName, chapterNumber, outputType = "default", cleanVerse = true)
 ```
 
 ## Parameters
@@ -31,8 +31,8 @@ The function returns either an array or a string, depending on the `outputType` 
 ```javascript
 const { getChapter } = require('best-bible');
 
-const verse = getChapter('John', 3);
-console.log(verse);
+const chapter = getChapter('John', 3);
+console.log(chapter);
 ```
 
 ### Using Different Output Types
@@ -40,14 +40,14 @@ console.log(verse);
 1. Default Output:
 ```javascript
 const chapter = getChapter('Psalms', 23);
-console.log(verse);
+console.log(chapter);
 // Output: ['Verse', 'Verse', 'Verse']
 ```
 
 2. Indexed Output:
 ```javascript
-const verse = getVerse('Genesis', 1, 'indexed');
-console.log(verse);
+const chapter = getChapter('Genesis', 1, 'indexed');
+console.log(chapter);
 // Output: [
 // {
 //   key: 'Genesis 1:1',
@@ -63,7 +63,7 @@ console.log(verse);
 3. String Output:
 ```javascript
 const chapter = getChapter('Proverbs', 3, 'string');
-console.log(verse);
+console.log(chapter);
 // Output: 'Proverbs 3:1 - ... Proverbs 3:2 - ... etc.'
 ```
 
@@ -71,7 +71,7 @@ console.log(verse);
 
 ```javascript
 const chapter = getChapter('John', 3, 25, 'default', false);
-console.log(verse);
+console.log(chapter);
 // Output: ['..', '# Then there arose a question between [some] of John's disciples and the Jews about purifying.', '...']
 
 const cleanedChapter = getChapter('John', 3, 25, 'default', true);
