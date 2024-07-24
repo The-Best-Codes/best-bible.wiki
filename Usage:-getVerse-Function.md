@@ -1,5 +1,3 @@
-Here's a comprehensive page for the `getVerse` function usage:
-
 # getVerse Function
 
 The `getVerse` function is a core component of the Best Bible package, allowing you to retrieve specific verses from the Bible with various output options.
