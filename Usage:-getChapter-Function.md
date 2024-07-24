@@ -85,7 +85,7 @@ The function will throw an Error if an invalid chapter reference is provided:
 
 ```javascript
 try {
-    const chapter = getChapter('Genesis', 100,);
+    const chapter = getChapter('Genesis', 100);
 } catch (error) {
     console.error(error.message); // Output: 'Invalid chapter reference'
 }
