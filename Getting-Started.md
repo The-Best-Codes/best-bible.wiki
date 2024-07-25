@@ -26,7 +26,31 @@ You can also download the ZIP file directly from our [GitHub repository](https:/
 
 ## Browser Support
 
-Currently, Best Bible is not available for browser environments via CDN. We're working on providing browser support in future releases. Stay tuned for updates!
+Using the browser script is not recommended, as it combines the `utils/`, `src/`, and `data/bible.json` files. This means it is quite large and can slow down your initial page load time dramatically. To help with this, you can wait until after the page has loaded to inject the script, or simply use the npm package with a framework as intended.
+
+If you still want to use the browser package, you can do so by adding the following `script` tag to your HTML head or body element:
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/best-bible@latest/dist/browser/best-bible.min.js"></script>
+```
+
+Browser usage will be the same as the npm package except by prefixing functions with the `BestBible` namespace. See below:
+
+```js
+// Example in Node
+import { getVerse } from 'best-bible';
+const verse = getVerse("John", 3, 16);
+console.log(verse);
+```
+
+```js
+// Example in browser
+// Optionally, if you don't inject the script after page load, wait for the script itself to load before using it
+document.addEventListener("DOMContentLoaded", function () {
+  const verse = BestBible.getVerse('John', 3, 16);
+  console.log(verse);
+});
+```
 
 ---
 
