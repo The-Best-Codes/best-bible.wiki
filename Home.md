@@ -26,5 +26,7 @@ This wiki provides comprehensive documentation for the best-bible npm package, a
      - [isValidBook](https://github.com/The-Best-Codes/best-bible/wiki/Usage#isvalidbook)
      - [isValidChapter](https://github.com/The-Best-Codes/best-bible/wiki/Usage#isvalidchapter)
      - [isValidVerse](https://github.com/The-Best-Codes/best-bible/wiki/Usage#isvalidverse)
+3. [License](License)
+4. [Data Input Format](https://github.com/The-Best-Codes/best-bible/wiki/Data-Input)
 
 For any questions or issues, please visit our [GitHub repository](https://github.com/The-Best-Codes/best-bible) or [npm page](https://www.npmjs.com/package/best-bible).
