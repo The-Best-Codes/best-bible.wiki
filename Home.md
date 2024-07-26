@@ -5,8 +5,8 @@ This wiki provides comprehensive documentation for the best-bible npm package, a
 ## Table of Contents
 
 1. [Getting Started](Getting-Started)
-   - About
-   - Installation
+   - [About](Getting-Started#about)
+   - [Installation](Getting-Started#installation)
 
 2. [Usage](Usage)
    - [getVerse](https://github.com/The-Best-Codes/best-bible/wiki/Usage#getverse)
