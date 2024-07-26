@@ -1,1 +1,1 @@
-&copy; 2024 The-Best-Codes
+&copy; 2024 by The-Best-Codes
