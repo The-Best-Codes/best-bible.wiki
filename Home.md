@@ -1,3 +1,5 @@
+<img src="https://github.com/The-Best-Codes/best-bible/raw/main/.image/best-bible-js-logo.png?raw=true" alt="logo" for="cover" />
+
 # Welcome to the best-bible wiki
 
 This wiki provides comprehensive documentation for the best-bible npm package, a powerful and easy-to-use Node.js library for accessing and analyzing Bible data.
