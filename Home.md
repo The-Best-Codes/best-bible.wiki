@@ -9,20 +9,20 @@ This wiki provides comprehensive documentation for the best-bible npm package, a
    - Installation
 
 2. [Usage](Usage)
-   - getVerse
-   - getChapter
-   - getBook
-   - getRange
-   - getChapterCount
-   - getVerseCount
-   - getBibleBooks
-   - searchVerse
-   - parseVerse
-   - resolveAbbreviation
-   - bibleStats
-   - bibleValidation
-     - isValidBook
-     - isValidChapter
-     - isValidVerse
+   - [getVerse](https://github.com/The-Best-Codes/best-bible/wiki/Usage#getverse)
+   - [getChapter](https://github.com/The-Best-Codes/best-bible/wiki/Usage#getchapter)
+   - [getBook](https://github.com/The-Best-Codes/best-bible/wiki/Usage#getbook)
+   - [getRange](https://github.com/The-Best-Codes/best-bible/wiki/Usage#getrange)
+   - [getChapterCount](https://github.com/The-Best-Codes/best-bible/wiki/Usage#getverse)
+   - [getVerseCount](https://github.com/The-Best-Codes/best-bible/wiki/Usage#getversecount)
+   - [getBibleBooks](https://github.com/The-Best-Codes/best-bible/wiki/Usage#getbiblebooks)
+   - [searchVerse](https://github.com/The-Best-Codes/best-bible/wiki/Usage#searchverse)
+   - [parseVerse](https://github.com/The-Best-Codes/best-bible/wiki/Usage#parseverse)
+   - [resolveAbbreviation](https://github.com/The-Best-Codes/best-bible/wiki/Usage#resolveabbreviation)
+   - [bibleStats](https://github.com/The-Best-Codes/best-bible/wiki/Usage#biblestats)
+   - [bibleValidation](https://github.com/The-Best-Codes/best-bible/wiki/Usage#biblevalidation)
+     - [isValidBook](https://github.com/The-Best-Codes/best-bible/wiki/Usage#isvalidbook)
+     - [isValidChapter](https://github.com/The-Best-Codes/best-bible/wiki/Usage#isvalidchapter)
+     - [isValidVerse](https://github.com/The-Best-Codes/best-bible/wiki/Usage#isvalidverse)
 
 For any questions or issues, please visit our [GitHub repository](https://github.com/The-Best-Codes/best-bible) or [npm page](https://www.npmjs.com/package/best-bible).
