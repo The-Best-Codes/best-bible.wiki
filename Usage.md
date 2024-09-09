@@ -20,7 +20,7 @@ This page provides detailed information on how to use the various functions prov
 ## getVerse
 
 ```javascript
-getVerse(bookName, chapterNumber, verseNumber, outputType = "default", cleanVerse = true)
+getVerse(bookName, chapterNumber, verseNumber, outputType = "default")
 ```
 
 Retrieves a specific verse from the Bible.
@@ -30,14 +30,13 @@ Retrieves a specific verse from the Bible.
   - `chapterNumber` (number): The number of the chapter containing the verse.
   - `verseNumber` (number): The number of the verse to retrieve.
   - `outputType` (string, optional): The type of output format desired ("default", "indexed", or "string").
-  - `cleanVerse` (boolean, optional): Whether to clean the verse before returning it.
 
 - Returns: Array or string, depending on the outputType.
 
 ## getChapter
 
 ```javascript
-getChapter(bookName, chapterNumber, outputType = "default", cleanVerse = true)
+getChapter(bookName, chapterNumber, outputType = "default")
 ```
 
 Retrieves a specific chapter from the Bible.
@@ -46,14 +45,13 @@ Retrieves a specific chapter from the Bible.
   - `bookName` (string): The name of the book containing the chapter.
   - `chapterNumber` (number): The number of the chapter to retrieve.
   - `outputType` (string, optional): The type of output format desired ("default", "indexed", or "string").
-  - `cleanVerse` (boolean, optional): Whether to clean the verses before returning them.
 
 - Returns: Array or string, depending on the outputType.
 
 ## getBook
 
 ```javascript
-getBook(bookName, outputType = "default", cleanVerse = true)
+getBook(bookName, outputType = "default")
 ```
 
 Retrieves a specific book from the Bible.
@@ -61,14 +59,13 @@ Retrieves a specific book from the Bible.
 - Parameters:
   - `bookName` (string): The name of the book to retrieve.
   - `outputType` (string, optional): The type of output format desired ("default", "indexed", or "string").
-  - `cleanVerse` (boolean, optional): Whether to clean the verses before returning them.
 
 - Returns: Array, string, or object, depending on the outputType.
 
 ## getRange
 
 ```javascript
-getRange(startBookName, startChapterNumber, startVerseNumber, endBookName, endChapterNumber, endVerseNumber, outputType = "default", cleanVerse = true)
+getRange(startBookName, startChapterNumber, startVerseNumber, endBookName, endChapterNumber, endVerseNumber, outputType = "default")
 ```
 
 Retrieves a range of verses from the Bible.
@@ -81,7 +78,6 @@ Retrieves a range of verses from the Bible.
   - `endChapterNumber` (number): The number of the ending chapter.
   - `endVerseNumber` (number): The number of the ending verse.
   - `outputType` (string, optional): The type of output format desired ("default", "indexed", or "string").
-  - `cleanVerse` (boolean, optional): Whether to clean the verses before returning them.
 
 - Returns: Array or string, depending on the outputType.
 
