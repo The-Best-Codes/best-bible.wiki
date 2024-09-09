@@ -81,7 +81,6 @@ When calling any function which requires a book name, use a book name from the f
 When calling any function which requires a chapter or verse, use a positive integer. You will never need to use a chapter number larger than 150, or a verse number larger than 176.
 
 
-_Footnotes_
-
+_Footnotes_<br>
 [Psalms 150 - KJV](https://www.biblegateway.com/passage/?search=Psalms+150&version=KJV)<br>
 [Psalms 119 - KJV](https://www.biblegateway.com/passage/?search=Psalms+119&version=KJV)
