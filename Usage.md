@@ -12,10 +12,9 @@ This page provides detailed information on how to use the various functions prov
 6. [getVerseCount](#getversecount)
 7. [getBibleBooks](#getbiblebooks)
 8. [searchVerse](#searchverse)
-9. [parseVerse](#parseverse)
-10. [resolveAbbreviation](#resolveabbreviation)
-11. [bibleStats](#biblestats)
-12. [bibleValidation](#biblevalidation)
+9. [resolveAbbreviation](#resolveabbreviation)
+10. [bibleStats](#biblestats)
+11. [bibleValidation](#biblevalidation)
 
 ## getVerse
 
@@ -133,20 +132,6 @@ Searches for a query string in each verse of the Bible and returns the matching 
   - `outputType` (string, optional): The type of output format desired ("indexed" or "string").
 
 - Returns: Array or string of matching verses, depending on the outputType.
-
-## parseVerse
-
-```javascript
-parseVerse(verse, outputType = "default")
-```
-
-Parses a verse string and returns either an array of word objects or a cleaned string.
-
-- Parameters:
-  - `verse` (string): The verse string to parse.
-  - `outputType` (string, optional): The type of output desired ("default", "string", or "indexed").
-
-- Returns: Array or string, depending on the outputType.
 
 ## resolveAbbreviation
 
