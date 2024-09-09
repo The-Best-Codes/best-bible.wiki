@@ -19,7 +19,6 @@ This wiki provides comprehensive documentation for the best-bible npm package, a
    - [getVerseCount](https://github.com/The-Best-Codes/best-bible/wiki/Usage#getversecount)
    - [getBibleBooks](https://github.com/The-Best-Codes/best-bible/wiki/Usage#getbiblebooks)
    - [searchVerse](https://github.com/The-Best-Codes/best-bible/wiki/Usage#searchverse)
-   - [parseVerse](https://github.com/The-Best-Codes/best-bible/wiki/Usage#parseverse)
    - [resolveAbbreviation](https://github.com/The-Best-Codes/best-bible/wiki/Usage#resolveabbreviation)
    - [bibleStats](https://github.com/The-Best-Codes/best-bible/wiki/Usage#biblestats)
    - [bibleValidation](https://github.com/The-Best-Codes/best-bible/wiki/Usage#biblevalidation)
